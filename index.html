@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JSON Formatter &amp; Validator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>JSON Formatter &amp; Validator</h1>
+      <p class="subtitle">Lightweight, zero-dependency tool to format, minify, and validate JSON.</p>
+    </header>
+
+    <main class="main">
+      <div class="toolbar">
+        <button id="format-btn" class="btn btn-primary" type="button">Format / Prettify</button>
+        <button id="minify-btn" class="btn btn-secondary" type="button">Minify</button>
+        <button id="copy-btn" class="btn btn-outline" type="button">Copy Output</button>
+        <button id="clear-btn" class="btn btn-ghost" type="button">Clear</button>
+      </div>
+
+      <div id="status-banner" class="status-banner hidden" role="alert" aria-live="polite"></div>
+
+      <div class="editor-wrapper">
+        <label for="json-input" class="sr-only">JSON Input</label>
+        <textarea
+          id="json-input"
+          class="json-textarea"
+          placeholder='Paste or type your JSON here...&#10;Example: {"name": "Alice", "age": 30, "skills": ["HTML", "CSS", "JS"]}'
+          spellcheck="false"
+        ></textarea>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>100% client-side &middot; No data leaves your browser</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
